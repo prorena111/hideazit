@@ -30,7 +30,7 @@ p{margin:6px 0;color:#4A4658;font-size:15px}
 (function () {
   var store = 'https://play.google.com/store/apps/details?id=kr.khancompany.hideazit';
   // App Store 심사가 끝나 앱 번호가 나오면 채운다(https://apps.apple.com/kr/app/id번호). 비어 있으면 받기 단추를 숨긴다.
-  var appStore = '';
+  var appStore = 'https://apps.apple.com/kr/app/id6835052794';
   var q = new URLSearchParams(location.search);
   // 모양이 맞는 값만 쓴다(앱도 같은 규칙으로 다시 본다).
   var m = /^[A-Za-z0-9_-]{1,64}$/.test(q.get('m') || '') ? q.get('m') : '';
